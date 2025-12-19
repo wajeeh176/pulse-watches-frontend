@@ -12,8 +12,8 @@
     "@emotion/styled"
   ],
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
+    "dev": "node init && vite",
+    "build": "node init && vite build",
     "preview": "vite preview",
     "optimize-images": "node scripts/optimize-images.js"
   },
